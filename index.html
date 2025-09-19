@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="5">
+  <title>Hotspot Keep Alive</title>
+</head>
+<body>
+  <p>Time: <span id="time"></span></p>
+  <script>
+    setInterval(function() {
+      document.getElementById("time").innerText = new Date().toLocaleTimeString();
+    }, 1000);
+  </script>
+</body>
+</html>
